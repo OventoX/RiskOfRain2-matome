@@ -8,38 +8,40 @@
 </head>
 <body>
 <header class="site-header">
-  <h1>Risk of Rain 2 まとめ</h1>
-  <p class="subtitle" id="summary-line"></p>
-  <p class="source-note">出典：<a href="https://riskofrain2.wiki.gg/wiki/Items" target="_blank" rel="noopener">Risk of Rain 2 Wiki (wiki.gg)</a>（2026-12-05取得）。効果は数値中心の要約です。アイテム総数はWiki本文の表記ではなく表の実数（268件）を採用しています。</p>
+  <div class="header-inner">
+    <h1>Risk of Rain 2 まとめ</h1>
+    <p class="subtitle" id="summary-line"></p>
+    <p class="source-note">出典：<a href="https://riskofrain2.wiki.gg/wiki/Items" target="_blank" rel="noopener">Risk of Rain 2 Wiki (wiki.gg)</a>（2026-12-05取得）。効果は数値中心の要約です。アイテム総数はWiki本文の表記ではなく表の実数（268件）を採用しています。</p>
+  </div>
 </header>
 
-<nav class="tabs" role="tablist">
-  <button class="tab active" data-tab="items" role="tab">アイテム</button>
-  <button class="tab" data-tab="survivors" role="tab">サバイバー</button>
-  <button class="tab" data-tab="stages" role="tab">ステージ</button>
+<nav class="tabs" role="tablist" aria-label="コンテンツ切り替え">
+  <button class="tab active" data-tab="items" role="tab" aria-selected="true">アイテム</button>
+  <button class="tab" data-tab="survivors" role="tab" aria-selected="false">サバイバー</button>
+  <button class="tab" data-tab="stages" role="tab" aria-selected="false">ステージ</button>
 </nav>
 
 <main>
-  <section id="panel-items" class="panel active">
+  <section id="panel-items" class="panel active" role="tabpanel">
     <div class="controls">
-      <input type="search" id="item-search" placeholder="アイテム名・効果で検索">
-      <div class="chips" id="rarity-chips"></div>
+      <input type="search" id="item-search" placeholder="アイテム名・効果・DLCで検索" aria-label="アイテム検索">
+      <div class="chips" id="rarity-chips" aria-label="レアリティ絞り込み"></div>
     </div>
     <p class="count-line" id="item-count"></p>
-    <div class="grid" id="item-grid"></div>
+    <div class="grid item-grid" id="item-grid"></div>
   </section>
 
-  <section id="panel-survivors" class="panel">
+  <section id="panel-survivors" class="panel" role="tabpanel">
     <div class="controls">
-      <input type="search" id="survivor-search" placeholder="サバイバー名・スキル名で検索">
+      <input type="search" id="survivor-search" placeholder="サバイバー名・スキル名・効果で検索" aria-label="サバイバー検索">
     </div>
     <p class="count-line" id="survivor-count"></p>
-    <div class="grid wide" id="survivor-grid"></div>
+    <div class="grid wide survivor-grid" id="survivor-grid"></div>
   </section>
 
-  <section id="panel-stages" class="panel">
+  <section id="panel-stages" class="panel" role="tabpanel">
     <div class="controls">
-      <input type="search" id="stage-search" placeholder="ステージ名・ギミックで検索">
+      <input type="search" id="stage-search" placeholder="ステージ名・ギミック・DLCで検索" aria-label="ステージ検索">
     </div>
     <div id="stage-notes"></div>
     <p class="count-line" id="stage-count"></p>
@@ -48,7 +50,7 @@
 </main>
 
 <footer class="site-footer">
-  <p>個人用のデータまとめサイトです。ゲーム画像は使用していません。</p>
+  <p>個人用のデータまとめサイトです。アイテム・サバイバー画像は <a href="https://riskofrain2.wiki.gg/" target="_blank" rel="noopener">Risk of Rain 2 Wiki (wiki.gg)</a> のURLを参照して表示しています。</p>
 </footer>
 
 <script src="data.js"></script>
