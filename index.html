@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risk of Rain 2 まとめ | アイテム・サバイバー・ステージ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Risk of Rain 2 まとめ</h1>
+  <p class="subtitle" id="summary-line"></p>
+  <p class="source-note">出典：<a href="https://riskofrain2.wiki.gg/wiki/Items" target="_blank" rel="noopener">Risk of Rain 2 Wiki (wiki.gg)</a>（2026-12-05取得）。効果は数値中心の要約です。アイテム総数はWiki本文の表記ではなく表の実数（268件）を採用しています。</p>
+</header>
+
+<nav class="tabs" role="tablist">
+  <button class="tab active" data-tab="items" role="tab">アイテム</button>
+  <button class="tab" data-tab="survivors" role="tab">サバイバー</button>
+  <button class="tab" data-tab="stages" role="tab">ステージ</button>
+</nav>
+
+<main>
+  <section id="panel-items" class="panel active">
+    <div class="controls">
+      <input type="search" id="item-search" placeholder="アイテム名・効果で検索">
+      <div class="chips" id="rarity-chips"></div>
+    </div>
+    <p class="count-line" id="item-count"></p>
+    <div class="grid" id="item-grid"></div>
+  </section>
+
+  <section id="panel-survivors" class="panel">
+    <div class="controls">
+      <input type="search" id="survivor-search" placeholder="サバイバー名・スキル名で検索">
+    </div>
+    <p class="count-line" id="survivor-count"></p>
+    <div class="grid wide" id="survivor-grid"></div>
+  </section>
+
+  <section id="panel-stages" class="panel">
+    <div class="controls">
+      <input type="search" id="stage-search" placeholder="ステージ名・ギミックで検索">
+    </div>
+    <div id="stage-notes"></div>
+    <p class="count-line" id="stage-count"></p>
+    <div id="stage-groups"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>個人用のデータまとめサイトです。ゲーム画像は使用していません。</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
