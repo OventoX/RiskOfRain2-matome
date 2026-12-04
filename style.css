@@ -34,9 +34,10 @@ a {
 
 /* ===== ヘッダー ===== */
 .site-header {
-  padding: 24px 20px 14px;
-  max-width: 1240px;
+  width: 100%;
+  max-width: 1920px;
   margin: 0 auto;
+  padding: 22px clamp(12px, 2vw, 32px) 12px;
 }
 
 .site-header h1 {
@@ -64,9 +65,10 @@ a {
 .tabs {
   display: flex;
   gap: 8px;
-  padding: 8px 20px 0;
-  max-width: 1240px;
+  width: 100%;
+  max-width: 1920px;
   margin: 0 auto;
+  padding: 8px clamp(12px, 2vw, 32px) 0;
 }
 
 .tab {
@@ -97,9 +99,10 @@ a {
 
 /* ===== メインパネル ===== */
 main {
-  max-width: 1240px;
+  width: 100%;
+  max-width: 1920px;
   margin: 0 auto;
-  padding: 0 20px 28px;
+  padding: 0 clamp(12px, 2vw, 32px) 28px;
 }
 
 .panel {
@@ -430,6 +433,23 @@ main {
   margin-right: 6px;
 }
 
+.build-box {
+  background: rgba(111, 206, 98, 0.08);
+  border: 1px solid rgba(111, 206, 98, 0.35);
+  border-left: 4px solid #6fce62;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--text-soft);
+}
+
+.build-label {
+  font-weight: 700;
+  color: #6fce62;
+  margin-right: 6px;
+}
+
 .skill-list {
   list-style: none;
   margin: 0;
@@ -571,9 +591,10 @@ main {
 
 /* ===== フッター ===== */
 .site-footer {
-  max-width: 1240px;
+  width: 100%;
+  max-width: 1920px;
   margin: 0 auto;
-  padding: 0 20px 32px;
+  padding: 0 clamp(12px, 2vw, 32px) 32px;
   color: var(--muted);
   font-size: 0.9rem;
 }

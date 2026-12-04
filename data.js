@@ -296,7 +296,7 @@ const ROR2_ITEMS = [
 
 const ROR2_SURVIVORS = [
 // ===== 基本ゲーム (11) =====
-{ name:"Commando", dlc:"Base", unlock:"初期解放", hp:"110(+33)", regen:"1", dmg:"12(+2.4)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Commando", img:"https://riskofrain2.wiki.gg/images/thumb/Commando.png/48px-Commando.png?f6fe3c",
+{ name:"Commando", dlc:"Base", unlock:"初期解放", hp:"110(+33)", regen:"1", dmg:"12(+2.4)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Commando", img:"https://riskofrain2.wiki.gg/images/thumb/Commando.png/48px-Commando.png?f6fe3c", build:"高連射・高Proc係数のDouble Tapを活かすProc連鎖ビルド（Soldier's Syringe、Tri-Tip Dagger、Ukulele、AtG Missile Mk. 1、Lens-Maker's Glasses）",
   passive:"",
   skills:[
     { slot:"Primary", name:"Double Tap", effect:"100%ダメージの連射弾、6発/秒" },
@@ -304,7 +304,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Tactical Dive", effect:"前方ロール、CD4秒", alts:[{ name:"Tactical Slide", effect:"スライド、射撃可、CD4秒（Godspeed）" }] },
     { slot:"Special", name:"Suppressive Fire", effect:"100%/発の連射でスタン、発数は攻撃速度で増加、CD9秒", alts:[{ name:"Frag Grenade", effect:"700%、2個保持、CD5秒（Incorruptible）" },{ name:"Sabotage", effect:"爆発物3個×400%、CD7秒（Retribution／Hallowed Concepts）" }] },
   ] },
-{ name:"Huntress", dlc:"Base", unlock:"初期解放", hp:"90(+27)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Huntress", img:"https://riskofrain2.wiki.gg/images/thumb/Huntress.png/48px-Huntress.png?41a541",
+{ name:"Huntress", dlc:"Base", unlock:"初期解放", hp:"90(+27)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Huntress", img:"https://riskofrain2.wiki.gg/images/thumb/Huntress.png/48px-Huntress.png?41a541", build:"Flurry＋クリティカル率（Lens-Maker's Glasses、Predatory Instincts）＋Backup Magazine（Laser Glaive連打）＋攻撃速度・機動力",
   passive:"移動中（スプリント中）も射撃・スキル使用可",
   skills:[
     { slot:"Primary", name:"Strafe", effect:"60m以内の敵を自動照準するホーミング矢、0.5秒ごと", alts:[{ name:"Flurry", effect:"矢を3本連射、クリティカル判定は1回" }] },
@@ -312,7 +312,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Blink", effect:"短距離テレポート、CD2秒", alts:[{ name:"Phase Blink", effect:"2回保持できるテレポート" }] },
     { slot:"Special", name:"Arrow Rain", effect:"指定範囲に矢の雨、330%/斉射、CD9秒", alts:[{ name:"Laser Cyclone", effect:"旋回するレーザーで120%ダメージ（Hallowed Concepts）" }] },
   ] },
-{ name:"Bandit", dlc:"Base", unlock:"Warrior", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Bandit", img:"https://riskofrain2.wiki.gg/images/thumb/Bandit.png/48px-Bandit.png?8b495a",
+{ name:"Bandit", dlc:"Base", unlock:"Warrior", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Bandit", img:"https://riskofrain2.wiki.gg/images/thumb/Bandit.png/48px-Bandit.png?8b495a", build:"Backstab確定クリティカルを活かす出血・クリティカル系（Tri-Tip Dagger、Shatterspleen、Harvester's Scythe）＋リロード短縮の攻撃速度",
   passive:"Backstab：背後からの攻撃は必ずクリティカル",
   skills:[
     { slot:"Primary", name:"Burst", effect:"散弾銃、5発×100%、0.3秒/発", alts:[{ name:"Blast", effect:"330%×4発の精密射撃（Classic Man）" }] },
@@ -320,7 +320,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Smoke Bomb", effect:"スタン＋200%ダメージ、透明化と移動速度+200%、CD6秒" },
     { slot:"Special", name:"Lights Out", effect:"600%、キルで全スキルCDリセット、CD4秒", alts:[{ name:"Desperado", effect:"600%、キルで+10%ダメージのトークンを永続蓄積（B&E）" }] },
   ] },
-{ name:"MUL-T", dlc:"Base", unlock:"Verified", hp:"200(+60)", regen:"1（Drizzle 1.5／Monsoon 0.6）", dmg:"11(+2.2)", armor:12, url:"https://riskofrain2.wiki.gg/wiki/MUL-T", img:"https://riskofrain2.wiki.gg/images/thumb/MUL-T.png/48px-MUL-T.png?b60add",
+{ name:"MUL-T", dlc:"Base", unlock:"Verified", hp:"200(+60)", regen:"1（Drizzle 1.5／Monsoon 0.6）", dmg:"11(+2.2)", armor:12, url:"https://riskofrain2.wiki.gg/wiki/MUL-T", img:"https://riskofrain2.wiki.gg/images/thumb/MUL-T.png/48px-MUL-T.png?b60add", build:"Power Mode＋Double Auto-NailgunのProc特化（Syringe、Tri-Tip Dagger、Ukulele）、またはRebar Puncher＋Crowbarの単発高火力",
   passive:"Primaryを2種装備し切り替え可",
   skills:[
     { slot:"Primary", name:"Auto-Nailgun", effect:"70%、12発/秒" },
@@ -329,7 +329,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Transport Mode", effect:"突進し250%、防御+200、速度+220%、CD6秒" },
     { slot:"Special", name:"Retool", effect:"装備中のPrimaryを切り替え、CD0.5秒", alts:[{ name:"Power Mode", effect:"両Primaryを同時使用、防御+100、移動-60%、CD5秒（Seventh Day）" }] },
   ] },
-{ name:"Engineer", dlc:"Base", unlock:"Engineering Perfection", hp:"130(+39)", regen:"1", dmg:"14(+2.8)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Engineer", img:"https://riskofrain2.wiki.gg/images/thumb/Engineer.png/48px-Engineer.png?220ed3",
+{ name:"Engineer", dlc:"Base", unlock:"Engineering Perfection", hp:"130(+39)", regen:"1", dmg:"14(+2.8)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Engineer", img:"https://riskofrain2.wiki.gg/images/thumb/Engineer.png/48px-Engineer.png?220ed3", build:"タレット共有を活かす設置特化（Bustling Fungus / Weeping Fungus、Dio's Best Friend、Tri-Tip Dagger、Lens-Maker's Glasses、Shuriken）",
   passive:"",
   skills:[
     { slot:"Primary", name:"Bouncing Grenades", effect:"最大8回跳弾するグレネード、各100%", alts:[{ name:"Laser Cutter", effect:"270〜630%/秒のレーザー、タレット・ドローンを回復（Mad Scientist／Hallowed Concepts）" }] },
@@ -337,7 +337,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Bubble Shield", effect:"15秒間・半径10mの無敵バブル、CD25秒", alts:[{ name:"Thermal Harpoons", effect:"最大4体をペイントし各500%、CD2.5秒（Zero Sum）" }] },
     { slot:"Special", name:"TR12 Gauss Auto-Turret", effect:"アイテムを継承するタレットを最大2基設置、CD30秒。タレット自体の体力130、ダメージ16、再生1.5", alts:[{ name:"TR58 Carbonizer", effect:"移動式タレット、200%/秒のレーザーで50%スロウ（Better With Friends）" }] },
   ] },
-{ name:"Artificer", dlc:"Base", unlock:"Pause", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Artificer", img:"https://riskofrain2.wiki.gg/images/thumb/Artificer.png/48px-Artificer.png?11704d",
+{ name:"Artificer", dlc:"Base", unlock:"Pause", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Artificer", img:"https://riskofrain2.wiki.gg/images/thumb/Artificer.png/48px-Artificer.png?11704d", build:"スキル回転・単発高火力を活かすCD短縮・バンド系（Alien Head、Backup Magazine、Kjaro's / Runald's Band、Ignition Tank）",
   passive:"ENV Suit：ジャンプ長押しでホバリング",
   skills:[
     { slot:"Primary", name:"Flame Bolt", effect:"280%、着火、4発保持、CD1.3秒", alts:[{ name:"Plasma Bolt", effect:"280%、半径6mで爆発（Massacre）" }] },
@@ -345,7 +345,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Snapfreeze", effect:"100%ダメージの氷壁で凍結、CD12秒", alts:[{ name:"Tectonic Blast", effect:"8発×100%の氷塊、オイルとWeak付与、2回保持、CD7秒（One Giant Leap／Hallowed Concepts）" }] },
     { slot:"Special", name:"Flamethrower", effect:"約2000%の火炎放射、CD5秒", alts:[{ name:"Ion Surge", effect:"800%＋スタンで上空へ打ち上げ（Orbital Bombardment）" }] },
   ] },
-{ name:"Mercenary", dlc:"Base", unlock:"True Respite", hp:"110(+33)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Mercenary", img:"https://riskofrain2.wiki.gg/images/thumb/Mercenary.png/48px-Mercenary.png?52066f",
+{ name:"Mercenary", dlc:"Base", unlock:"True Respite", hp:"110(+33)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Mercenary", img:"https://riskofrain2.wiki.gg/images/thumb/Mercenary.png/48px-Mercenary.png?52066f", build:"近接・無敵＋Exposedを活かすCD短縮・クリティカル系（Purity、Alien Head、Backup Magazine、Focus Crystal、Lens-Maker's Glasses）",
   passive:"Cybernetic Enhancements：二段ジャンプ可",
   skills:[
     { slot:"Primary", name:"Laser Sword", effect:"130%、3段目に範囲攻撃とExpose付与。Expose：被弾した敵への攻撃でスキルCDが1秒短縮、+350%ダメージ" },
@@ -353,7 +353,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Blinding Assault", effect:"ダッシュし300%＋スタン、命中で最大3回まで再使用可、CD8秒", alts:[{ name:"Focused Assault", effect:"1秒後に700%＋Expose（Flash of Blades）" }] },
     { slot:"Special", name:"Eviscerate", effect:"7回×110%の斬撃、1.3秒無敵、CD6秒", alts:[{ name:"Slicing Winds", effect:"最大3体に8発×100%の風刃、最後の命中でExpose（Ethereal）" }] },
   ] },
-{ name:"REX", dlc:"Base", unlock:"Power Plant", hp:"130(+39)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/REX", img:"https://riskofrain2.wiki.gg/images/thumb/REX.png/48px-REX.png?aa81ad",
+{ name:"REX", dlc:"Base", unlock:"Power Plant", hp:"130(+39)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/REX", img:"https://riskofrain2.wiki.gg/images/thumb/REX.png/48px-REX.png?aa81ad", build:"自傷スキルで発動する被弾・回復系（Medkit、Planula、Razorwire、Topaz Brooch、Aegis）＋攻撃速度",
   passive:"Natural Toxins：攻撃した敵を弱体化（防御-30など、3秒）",
   skills:[
     { slot:"Primary", name:"DIRECTIVE: Inject", effect:"3発×80%、3発目で弱体化＋与ダメージの60%を回復" },
@@ -361,7 +361,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"DIRECTIVE: Disperse", effect:"弱体化＋ノックバックの衝撃波、CD5.5秒", alts:[{ name:"Bramble Volley", effect:"体力20%消費、550%の棘＋命中ごとに回復、CD5.5秒（Dunked）" },{ name:"Proliferation", effect:"体力20%消費、花を咲かせ200%で攻撃、そこへテレポート、CD5.5秒（Invasive Growth／Hallowed Concepts）" }] },
     { slot:"Special", name:"DIRECTIVE: Harvest", effect:"330%、死亡した敵が回復の実を落とす、CD6秒（Full of Life）", alts:[{ name:"Tangling Growth", effect:"体力25%消費、花が根で拘束し200%＋200%、拘束中の敵から回復、CD12秒" }] },
   ] },
-{ name:"Loader", dlc:"Base", unlock:"Guidance Offline", hp:"160(+48)", regen:"2.5", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Loader", img:"https://riskofrain2.wiki.gg/images/thumb/Loader.png/48px-Loader.png?38ed18",
+{ name:"Loader", dlc:"Base", unlock:"Guidance Offline", hp:"160(+48)", regen:"2.5", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Loader", img:"https://riskofrain2.wiki.gg/images/thumb/Loader.png/48px-Loader.png?38ed18", build:"Charged Gauntletの単発高火力を伸ばすトータルダメージ系（Kjaro's / Runald's Band、Crowbar、Focus Crystal、Ukulele、Backup Magazine）",
   passive:"Scrap Barrier：落下ダメージ無効、命中で最大体力5%のバリア",
   skills:[
     { slot:"Primary", name:"Knuckleboom", effect:"320%、0.6秒/発" },
@@ -369,7 +369,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Charged Gauntlet", effect:"速度に応じて600〜2700%、2.5秒チャージ、CD5秒", alts:[{ name:"Thunder Gauntlet", effect:"単体2100%＋扇形900%、0.4秒チャージ（Earthshatter）、CD5秒" }] },
     { slot:"Special", name:"M551 Pylon", effect:"100%の電撃を最大6体・14回、CD20秒", alts:[{ name:"Thunderslam", effect:"2000%の範囲攻撃＋スタン、CD8秒（The Thunderdome）" }] },
   ] },
-{ name:"Acrid", dlc:"Base", unlock:"...To Be Left Alone", hp:"160(+48)", regen:"2.5（Drizzle 3.75／Monsoon 1.5）", dmg:"15(+3)", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Acrid", img:"https://riskofrain2.wiki.gg/images/thumb/Acrid.png/48px-Acrid.png?e7a409",
+{ name:"Acrid", dlc:"Base", unlock:"...To Be Left Alone", hp:"160(+48)", regen:"2.5（Drizzle 3.75／Monsoon 1.5）", dmg:"15(+3)", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Acrid", img:"https://riskofrain2.wiki.gg/images/thumb/Acrid.png/48px-Acrid.png?e7a409", build:"Poison主軸の逃走・範囲処理（Gasoline、Will-o'-the-Wisp、移動速度系）。Blight運用時はPurity等のCD短縮が有効",
   passive:"Poison：毒DoT（最大体力1%/秒または基本ダメージ100%/秒の大きい方、10秒、致死なし）",
   skills:[
     { slot:"Primary", name:"Vicious Wounds", effect:"200%、3段目400%（Regenerative）" },
@@ -378,7 +378,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Epidemic", effect:"100%、最大20体へ拡散、CD10秒", alts:[{ name:"Cloying Breath", effect:"240%/秒の毒雲を6.5秒、CD12秒（Miracle／Hallowed Concepts）" }] },
     { slot:"Passive(alt)", name:"Blight", effect:"毒をスタック式にし60%/秒、5秒、致死あり（Easy Prey）" },
   ] },
-{ name:"Captain", dlc:"Base", unlock:"Washed Away", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Captain", img:"https://riskofrain2.wiki.gg/images/thumb/Captain.png/48px-Captain.png?7c775a",
+{ name:"Captain", dlc:"Base", unlock:"Washed Away", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Captain", img:"https://riskofrain2.wiki.gg/images/thumb/Captain.png/48px-Captain.png?7c775a", build:"低機動力を補う移動速度系（Paul's Goat Hoof、Energy Drink、Hopoo Feather）＋Vulcan Shotgun多段ヒットを活かす出血・Proc系",
   passive:"Defensive Microbots：敵の投射物を撃ち落とし、ドローンにも付与",
   skills:[
     { slot:"Primary", name:"Vulcan Shotgun", effect:"8発×120%、チャージで拡散が狭まる" },
@@ -387,7 +387,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Orbital Supply Beacon", effect:"ステージごとに2回使用、着弾で2000%。ビーコン4種：Healing（最大体力10%/秒回復）、Shocking（周期的にショック）、Resupply（装備を3回まで再使用可、Wanderlust）、Hacking（購入物を無料化、Worth Every Penny）" },
   ] },
 // ===== Survivors of the Void (2) =====
-{ name:"Railgunner", dlc:"Survivors of the Void", unlock:"初期解放", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Railgunner", img:"https://riskofrain2.wiki.gg/images/thumb/Railgunner.png/48px-Railgunner.png?12ed42",
+{ name:"Railgunner", dlc:"Survivors of the Void", unlock:"初期解放", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Railgunner", img:"https://riskofrain2.wiki.gg/images/thumb/Railgunner.png/48px-Railgunner.png?12ed42", build:"弱点確定クリティカルをクリダメへ変換するパッシブを活かす火力特化（Crowbar、Lens-Maker's Glasses、Ocular HUD、Kjaro's / Runald's Band）",
   passive:"Magnetic Accelerator：クリティカル率がクリティカルダメージに変換され、ランダムクリティカルは発生しない",
   skills:[
     { slot:"Primary", name:"XQR Smart Round System", effect:"100%、4発/秒、自動追尾弾" },
@@ -395,7 +395,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Concussion Device", effect:"自分と敵を押し出す、2回保持、CD6秒", alts:[{ name:"Polar Field Device", effect:"敵と投射物を遅くする場を12秒展開、CD12秒（Annihilator）" }] },
     { slot:"Special", name:"Supercharge", effect:"貫通4000%、弱点+50%、使用後は武器が一時使用不可、CD15秒", alts:[{ name:"Cryocharge", effect:"凍結する貫通攻撃2000%、CD15秒（Trickshot）" }] },
   ] },
-{ name:"Void Fiend", dlc:"Survivors of the Void", unlock:"Dragged Below", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Void_Fiend", img:"https://riskofrain2.wiki.gg/images/thumb/Void_Fiend.png/48px-Void_Fiend.png?6870c0",
+{ name:"Void Fiend", dlc:"Survivors of the Void", unlock:"Dragged Below", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Void_Fiend", img:"https://riskofrain2.wiki.gg/images/thumb/Void_Fiend.png/48px-Void_Fiend.png?6870c0", build:"変身管理向けの回復・クリティカル調整（回復系で腐敗抑制、Lens-Maker's Glassesでクリティカル時腐敗獲得）＋攻撃速度",
   passive:"Void Corruption：腐敗ゲージ100%で変身しスキルが強化版に変化。腐敗は非変身時+3%/秒、変身時-6.67%/秒。変身時は防御+100など",
   skills:[
     { slot:"Primary", name:"Drown", effect:"300%、スロウ、長射程、0.6秒/発。変身時 Corrupted Drown：2000%（250%×8/秒）、短射程・貫通、自分は減速" },
@@ -404,7 +404,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Suppress", effect:"腐敗25%を消費し最大体力25%回復。変身時 Corrupted Suppress：最大体力25%を消費し腐敗25%獲得、2回保持" },
   ] },
 // ===== Seekers of the Storm (3) =====
-{ name:"Seeker", dlc:"Seekers of the Storm", unlock:"初期解放", hp:"115(+34)", regen:"0.75", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Seeker", img:"https://riskofrain2.wiki.gg/images/thumb/Seeker.png/48px-Seeker.png?fcc88f",
+{ name:"Seeker", dlc:"Seekers of the Storm", unlock:"初期解放", hp:"115(+34)", regen:"0.75", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Seeker", img:"https://riskofrain2.wiki.gg/images/thumb/Seeker.png/48px-Seeker.png?fcc88f", build:"Sojourn中のバリア維持にSoul Spiral＋攻撃速度、自傷ダメージ緩和の防御・回復系（Repulsion Armor Plate、Planula、Topaz Brooch）",
   passive:"Inner Strength：Tranquility（最大7）をためるとスキルが強化される",
   skills:[
     { slot:"Primary", name:"Spirit Punch", effect:"貫通250%、3段目に350%の爆発＋50%スロウ" },
@@ -412,7 +412,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Sojourn", effect:"飛行して爆発500%＋500%/秒、自分の体力を消費、無敵、CD8秒", alts:[{ name:"Reprieve", effect:"最大体力20%のバリア、飛行、回復・ダメージの旋風、CD9秒（Scorched Earth）" }] },
     { slot:"Special", name:"Meditate", effect:"300%（Tranquilityごとに+200%、最大1700%）の衝撃波、味方を最大体力4%回復、Tranquility獲得、Saving Grace（蘇生）付き、CD14秒", alts:[{ name:"Palm Blast", effect:"チャージ式400〜700%（Tranquilityごとに+250%）、味方回復、3キャラ同時命中でTranquility＋バリア、CD12秒（Clear Mind）" }] },
   ] },
-{ name:"False Son", dlc:"Seekers of the Storm", unlock:"Purified Freedom", hp:"180(+54)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/False_Son", img:"https://riskofrain2.wiki.gg/images/thumb/False_Son.png/48px-False_Son.png?9138f4",
+{ name:"False Son", dlc:"Seekers of the Storm", unlock:"Purified Freedom", hp:"180(+54)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/False_Son", img:"https://riskofrain2.wiki.gg/images/thumb/False_Son.png/48px-False_Son.png?9138f4", build:"Growth（最大HP増加でSpike増加）を活かすHP増加系（Bison Steak、Infusion、Stone Flux Pauldron、Titanic Knurl）＋Backup Magazine",
   passive:"Lunar Tampering／Growth：未使用のLunar Spikeごとに攻撃速度+5%・防御+2.5、ボーナス最大体力でSpikeのストックが増加",
   skills:[
     { slot:"Primary", name:"Club of Forsaken", effect:"450%。Primary＋Secondary長押しでチャージし1000%の叩きつけ（1.3秒、半径13m）" },
@@ -420,7 +420,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Step of Brothers", effect:"ダッシュ、命中した敵ごとに200%の爆発、2回使用、CD8秒", alts:[{ name:"Meridian's Will", effect:"テレポートし150%の爆発＋引き寄せ、4秒間パッシブ3倍、CD10秒（Family Bonding）" }] },
     { slot:"Special", name:"Laser of the Father", effect:"チャージ式レーザー240〜1400%、4秒でSpikeを補充、CD15秒", alts:[{ name:"Laser Burst", effect:"1250%貫通、Spikeを50%補充、CD8秒（Stare Them Down）" }] },
   ] },
-{ name:"CHEF", dlc:"Seekers of the Storm", unlock:"Order Up!", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/CHEF", img:"https://riskofrain2.wiki.gg/images/thumb/CHEF.png/48px-CHEF.png?9c5cbf",
+{ name:"CHEF", dlc:"Seekers of the Storm", unlock:"Order Up!", hp:"110(+33)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/CHEF", img:"https://riskofrain2.wiki.gg/images/thumb/CHEF.png/48px-CHEF.png?9c5cbf", build:"CHEF's Kissの回復と調理デバフを活かす範囲・火傷強化（Ignition Tank、Gasoline、Focus Crystal、攻撃速度）",
   passive:"CHEF's Kiss：2つ以上のスキル/調理バフで敵を倒すと回復フードを落とす（最小で最大体力8%＋バフの種類ごとに+4）。スキルはChopped/Roasted/Chilled/Rolled/Oiledを付与",
   skills:[
     { slot:"Primary", name:"Dice", effect:"貫通する包丁200%、3回保持、長押しで宙に浮き、チャージで回収し2倍。強化版 Boosted Dice：16本の包丁で400%（Yes, CHEF!で強化）" },
@@ -429,7 +429,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Glaze", effect:"7発×250%のオイル、Weak＋Oiled付与、CD12秒", alts:[{ name:"Yes, CHEF!", effect:"400%の爆発で着火/凍結、次のスキルを強化、CD10秒（Barbecued Bison Recipe Complete）" }] },
   ] },
 // ===== Alloyed Collective (2) =====
-{ name:"Operator", dlc:"Alloyed Collective", unlock:"初期解放", hp:"90(+27)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Operator", img:"https://riskofrain2.wiki.gg/images/thumb/Operator.png/48px-Operator.png?27bdc6",
+{ name:"Operator", dlc:"Alloyed Collective", unlock:"初期解放", hp:"90(+27)", regen:"1", dmg:"12", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Operator", img:"https://riskofrain2.wiki.gg/images/thumb/Operator.png/48px-Operator.png?27bdc6", build:"H3-11の跳弾にオンヒット効果が乗るためProc・即死系（Lost Seer's Lenses、AtG Missile Mk. 1、Ukulele）＋ドローン強化",
   passive:"Drone Tech：ステージ開始時にドローン2体、自動修理。固有ドローン：CROSSHAIRS Gunner Mk2（跳弾）、DOC Healing Mk2（バリア）、CHIRP Transport Mk2（宝箱を運ぶ）",
   skills:[
     { slot:"Primary", name:"H3-11 OCR Custom", effect:"150〜600%（チャージで増加）、キルで跳弾、CD0.5秒" },
@@ -437,7 +437,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Ascent Protocol", effect:"ドローンで持ち上げられ、制御落下、再使用で跳躍、CD7秒（空中2.5秒）", alts:[{ name:"FIREWALL", effect:"シールドで攻撃を防ぎ、解放時に200〜600%、CD8秒（Not So Different）" }] },
     { slot:"Special", name:"Ejection Core", effect:"ドローンを発射し300%＋打ち上げ、Nano Bug（スキルダメージ+100%）付与、CD8秒", alts:[{ name:"Amp Core", effect:"ドローンがダメージを吸収し爆発300%〜、CD8秒（That Just Happened）" }] },
   ] },
-{ name:"Drifter", dlc:"Alloyed Collective", unlock:"Lost in Transit", hp:"170(+52)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Drifter", img:"https://riskofrain2.wiki.gg/images/thumb/Drifter.png/48px-Drifter.png?76c399",
+{ name:"Drifter", dlc:"Alloyed Collective", unlock:"Lost in Transit", hp:"170(+52)", regen:"1", dmg:"12", armor:20, url:"https://riskofrain2.wiki.gg/wiki/Drifter", img:"https://riskofrain2.wiki.gg/images/thumb/Drifter.png/48px-Drifter.png?76c399", build:"Trash to Treasureでスクラップ色に応じた強化（白＝移動、緑＝再生、赤＝攻撃速度、黄＝CD短縮）。一時アイテム生成を活かす手数・CD管理",
   passive:"Trash to Treasure：Item Scrapで強化（白：移動+6%、緑：再生+3/秒、赤：攻撃速度+30%、黄：CD-15%）",
   skills:[
     { slot:"Primary", name:"Blunt Force", effect:"170%、3段目350%＋スタン、40%でJunkを落とす。袋詰め時は Bludgeon：280%（質量で増加）、Junkを落とし、敵は3ヒットで破壊" },
@@ -446,7 +446,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Salvage", effect:"Junk8個消費で一時アイテム4個を生成、CD30秒", alts:[{ name:"Tinker", effect:"Junk8個消費で100%の衝撃波＋ランダムデバフ、アイテム/インタラクタブルをリロール、CD30秒（Leave No Trace）" }] },
   ] },
 // ===== Hallowed Concepts (2) =====
-{ name:"Enforcer", dlc:"Hallowed Concepts", unlock:"初期解放", hp:"130(+39)", regen:"1", dmg:"12", armor:30, url:"https://riskofrain2.wiki.gg/wiki/Enforcer", img:"https://riskofrain2.wiki.gg/images/thumb/Enforcer.png/48px-Enforcer.png?7b4d02",
+{ name:"Enforcer", dlc:"Hallowed Concepts", unlock:"初期解放", hp:"130(+39)", regen:"1", dmg:"12", armor:30, url:"https://riskofrain2.wiki.gg/wiki/Enforcer", img:"https://riskofrain2.wiki.gg/images/thumb/Enforcer.png/48px-Enforcer.png?7b4d02", build:"Defensive Stance軸のCD短縮・近接火力（Alien Head、Focus Crystal、Backup Magazine）＋低機動力を補う移動速度系",
   passive:"Big Man：ノックバック軽減、35m/s超の落下で最大3000%・スタン1秒の衝撃波（半径6〜40m）",
   skills:[
     { slot:"Primary", name:"Trenchbroom", effect:"スラッグ弾350%。Defensive Stanceでは貫通6発×70%の速射、6発装填（Defensive時は9発）、最終弾クリティカル", alts:[{ name:"Shrapnel Grenade", effect:"500%の弧を描く弾、Defensive時は3発×300%のクラスター（Burning Lead）" }] },
@@ -454,7 +454,7 @@ const ROR2_SURVIVORS = [
     { slot:"Utility", name:"Shield Tackle", effect:"突進600%/秒、ダッシュ150%＋スタン、2回保持、CD6秒", alts:[{ name:"Ripcord", effect:"グレネード起爆でPulling Blast 300%＋Taunt、自分は後方へ、2回保持、CD8秒（Safe and Sound）" }] },
     { slot:"Special", name:"Rally Point", effect:"400%の叩きつけ、Holdout Beacon（半径30m、16秒、キルでバリア）を設置、CD24秒", alts:[{ name:"Crash Point", effect:"跳躍し700%の叩きつけ、CD7秒（Indomitable）" }] },
   ] },
-{ name:"Acolyte", dlc:"Hallowed Concepts", unlock:"A Broken Ritual", hp:"130(+39)", regen:"0（全難易度）", dmg:"12(+2.4)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Acolyte", img:"https://riskofrain2.wiki.gg/images/thumb/Acolyte.png/48px-Acolyte.png?5f4491",
+{ name:"Acolyte", dlc:"Hallowed Concepts", unlock:"A Broken Ritual", hp:"130(+39)", regen:"0（全難易度）", dmg:"12(+2.4)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Acolyte", img:"https://riskofrain2.wiki.gg/images/thumb/Acolyte.png/48px-Acolyte.png?5f4491", build:"回復が攻撃速度に変換されるパッシブを活かす回復系（Bustling Fungus、Monster Tooth等）＋デバフ拡散（Noxious Thorn）",
   passive:"N'kuhana's Grace：回復不可、回復量の+40%が回復可能な体力になり、保持量1%ごとに攻撃速度+1%、1%/秒で減衰。代替 N'kuhana's Favor：回復不可、回復が攻撃速度スタックに変換、防御+20",
   skills:[
     { slot:"Primary", name:"Blade Slice", effect:"150%、クイックストライク200%×3、3回保持、CD8秒" },
@@ -463,7 +463,7 @@ const ROR2_SURVIVORS = [
     { slot:"Special", name:"Sacrifice", effect:"1000%、Convictionを2獲得、キルで+1、7で Litany: Dark Summons に変化し Anima Harvester に変身（体力400+120、防御100、速度12m/s）。Harvester時：P Torrential Slash 300%の波動（体力25%以下を処刑）、S Harrowing Chains 最大5体×250%、U Soul Storm 300%/秒＋スタン、Sp Banish 変身終了", alts:[{ name:"Anima Echo", effect:"近接攻撃の残像、Hit List" }] },
   ] },
 // ===== 特殊 (1) =====
-{ name:"Heretic", dlc:"Special", unlock:"Heresyアイテム4種を同時所持で変身", hp:"440(+132)", regen:"-6（Drizzle -9／Monsoon -3.6、負の再生）", dmg:"18(+3.6)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Heretic", img:"https://riskofrain2.wiki.gg/images/thumb/Heretic.png/48px-Heretic.png?c8cd79",
+{ name:"Heretic", dlc:"Special", unlock:"Heresyアイテム4種を同時所持で変身", hp:"440(+132)", regen:"-6（Drizzle -9／Monsoon -3.6、負の再生）", dmg:"18(+3.6)", armor:0, url:"https://riskofrain2.wiki.gg/wiki/Heretic", img:"https://riskofrain2.wiki.gg/images/thumb/Heretic.png/48px-Heretic.png?c8cd79", build:"負の再生を補う回復・無敵維持（Strides of Heresy追加、Bustling Fungus、Medkit、Cautious Slug）＋各Heresyアイテムのスタック",
   passive:"キャラ選択画面には出ない特殊キャラ。3段ジャンプ可。スキルがないスロットは Nevermore（鳴き声のみ、CD1秒）",
   skills:[
     { slot:"Primary", name:"Hungering Gaze", effect:"追尾する破片が遅れて爆発し120%、最大12発保持、CD2秒（+2秒/スタック）。Visions of Heresy依存" },

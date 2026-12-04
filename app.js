@@ -147,7 +147,7 @@ function renderSurvivors() {
     const skillText = s.skills
       .map((sk) => sk.name + " " + sk.effect + " " + (sk.alts || []).map((a) => a.name + " " + a.effect).join(" "))
       .join(" ");
-    const hay = (s.name + " " + s.dlc + " " + s.passive + " " + skillText).toLowerCase();
+    const hay = (s.name + " " + s.dlc + " " + s.passive + " " + (s.build || "") + " " + skillText).toLowerCase();
     if (q && !hay.includes(q)) continue;
     shown++;
 
@@ -185,6 +185,13 @@ function renderSurvivors() {
       passiveBox.appendChild(el("span", "passive-label", "パッシブ"));
       passiveBox.appendChild(document.createTextNode(s.passive));
       card.appendChild(passiveBox);
+    }
+
+    if (s.build) {
+      const buildBox = el("div", "build-box");
+      buildBox.appendChild(el("span", "build-label", "おすすめビルド"));
+      buildBox.appendChild(document.createTextNode(s.build));
+      card.appendChild(buildBox);
     }
 
     const list = el("ul", "skill-list");
